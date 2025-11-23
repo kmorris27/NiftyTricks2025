@@ -12,6 +12,6 @@ string Dog::getName() const {
     return name;
 }
 string Dog::speak() const {
-    return "woof";
+    return "bark";
 }
 
